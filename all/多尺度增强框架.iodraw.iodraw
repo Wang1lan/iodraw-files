@@ -76,8 +76,14 @@
         <mxCell id="XnxIiBgito3qmY0Qb-sE-23" value="FineMapCurve" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="800" y="300" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="XnxIiBgito3qmY0Qb-sE-28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="XnxIiBgito3qmY0Qb-sE-25" target="XnxIiBgito3qmY0Qb-sE-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-25" value="FindD" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1000" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="XnxIiBgito3qmY0Qb-sE-27" value="×" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="307.5" width="45" height="45" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
