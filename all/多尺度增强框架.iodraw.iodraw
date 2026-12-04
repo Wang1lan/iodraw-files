@@ -169,7 +169,10 @@
         <mxCell id="XnxIiBgito3qmY0Qb-sE-50" value="&lt;div&gt;小幅值细节：降低增强倍率，避免噪声放大。&lt;/div&gt;&lt;div&gt;中等幅值细节：重点增强精细纹理。&lt;/div&gt;&lt;div&gt;大幅值细节：降低增益，防止边缘过锐化。&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="730" y="361" width="260" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="XnxIiBgito3qmY0Qb-sE-53" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="XnxIiBgito3qmY0Qb-sE-54" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="XnxIiBgito3qmY0Qb-sE-53" target="NLqu1S1y9j5WatNbSoSm-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XnxIiBgito3qmY0Qb-sE-53" value="RawRGB" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="160" y="148.5" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
