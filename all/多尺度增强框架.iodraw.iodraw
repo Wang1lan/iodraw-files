@@ -163,7 +163,7 @@
         <mxCell id="XnxIiBgito3qmY0Qb-sE-48" value="&lt;div&gt;小幅值细节：适度增强，保留弱结构信息。&lt;/div&gt;&lt;div&gt;中等幅值细节：进行充分增强，提升组织结构感。&lt;/div&gt;&lt;div&gt;大幅值细节：逐渐降低增强倍率，限制 Halo 和黑边。&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="705" y="41" width="310" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="XnxIiBgito3qmY0Qb-sE-51" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" edge="1" parent="1" source="XnxIiBgito3qmY0Qb-sE-50" target="XnxIiBgito3qmY0Qb-sE-23">
+        <mxCell id="XnxIiBgito3qmY0Qb-sE-51" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" edge="1" parent="1" source="XnxIiBgito3qmY0Qb-sE-23" target="XnxIiBgito3qmY0Qb-sE-50">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-50" value="&lt;div&gt;小幅值细节：降低增强倍率，避免噪声放大。&lt;/div&gt;&lt;div&gt;中等幅值细节：重点增强精细纹理。&lt;/div&gt;&lt;div&gt;大幅值细节：降低增益，防止边缘过锐化。&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
