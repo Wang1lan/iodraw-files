@@ -17,10 +17,10 @@
           <mxGeometry x="400" y="180" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-2" value="自适应权重矩阵" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="400" y="300" width="120" height="60" as="geometry" />
+          <mxGeometry x="430" y="510" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-3" value="细节纹理" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="400" y="420" width="120" height="60" as="geometry" />
+          <mxGeometry x="400" y="300" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="XnxIiBgito3qmY0Qb-sE-7" target="XnxIiBgito3qmY0Qb-sE-9">
           <mxGeometry relative="1" as="geometry" />
