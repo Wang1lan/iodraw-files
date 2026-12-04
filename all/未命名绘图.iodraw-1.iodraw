@@ -34,7 +34,7 @@
         <mxCell id="XnxIiBgito3qmY0Qb-sE-7" value="MidLayer" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="600" y="180" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="XnxIiBgito3qmY0Qb-sE-9" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="XnxIiBgito3qmY0Qb-sE-9" value="MidMapCurve" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="800" y="180" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
