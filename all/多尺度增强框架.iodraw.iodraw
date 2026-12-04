@@ -22,6 +22,9 @@
         <mxCell id="XnxIiBgito3qmY0Qb-sE-1" value="结构轮廓" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="180" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="XnxIiBgito3qmY0Qb-sE-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="XnxIiBgito3qmY0Qb-sE-2" target="XnxIiBgito3qmY0Qb-sE-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-2" value="自适应权重矩阵" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="420" width="120" height="60" as="geometry" />
         </mxCell>
