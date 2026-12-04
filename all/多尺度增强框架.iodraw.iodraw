@@ -153,6 +153,9 @@
         <mxCell id="XnxIiBgito3qmY0Qb-sE-48" value="&lt;div&gt;小幅值细节：适度增强，保留弱结构信息。&lt;/div&gt;&lt;div&gt;中等幅值细节：进行充分增强，提升组织结构感。&lt;/div&gt;&lt;div&gt;大幅值细节：逐渐降低增强倍率，限制 Halo 和黑边。&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="705" y="41" width="310" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="XnxIiBgito3qmY0Qb-sE-50" value="Text" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="825" y="348" width="50" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
