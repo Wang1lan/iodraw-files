@@ -147,6 +147,9 @@
         <mxCell id="XnxIiBgito3qmY0Qb-sE-43" value="output" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="961.5" y="699.5" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="XnxIiBgito3qmY0Qb-sE-48" value="Text" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="825" y="58" width="50" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
