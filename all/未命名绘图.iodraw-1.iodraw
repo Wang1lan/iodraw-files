@@ -34,8 +34,14 @@
         <mxCell id="XnxIiBgito3qmY0Qb-sE-7" value="MidLayer" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="600" y="180" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="XnxIiBgito3qmY0Qb-sE-12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="XnxIiBgito3qmY0Qb-sE-9" target="XnxIiBgito3qmY0Qb-sE-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-9" value="MidMapCurve" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="800" y="180" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="XnxIiBgito3qmY0Qb-sE-11" value="MidD" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="180" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
