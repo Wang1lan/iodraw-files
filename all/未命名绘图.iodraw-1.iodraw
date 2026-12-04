@@ -13,7 +13,7 @@
         <mxCell id="XnxIiBgito3qmY0Qb-sE-2" value="自适应权重矩阵" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="300" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="XnxIiBgito3qmY0Qb-sE-3" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="XnxIiBgito3qmY0Qb-sE-3" value="细节纹理" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="420" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
