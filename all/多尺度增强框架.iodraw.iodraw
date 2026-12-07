@@ -1,6 +1,6 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0" version="24.7.17">
   <diagram name="第 1 页" id="eVjn2Bc_FO5rB8Ehh8RO">
-    <mxGraphModel dx="1666" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1426" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -213,8 +213,8 @@
             <mxPoint x="320" y="419.24999999999994" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="s3-mA1ZvnyixR3qPWgRG-6" value="可省略，直接可由前面得曲线&lt;div&gt;根据细节幅值映射出增益倍数&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="1240" y="43" width="180" height="40" as="geometry" />
+        <mxCell id="s3-mA1ZvnyixR3qPWgRG-6" value="可省略，直接可由前面得曲线&lt;div&gt;根据细节幅值映射出增益倍数&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="s3-mA1ZvnyixR3qPWgRG-1">
+          <mxGeometry x="130" y="37" width="180" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
