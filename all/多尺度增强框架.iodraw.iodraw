@@ -213,6 +213,9 @@
             <mxPoint x="320" y="419.24999999999994" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="s3-mA1ZvnyixR3qPWgRG-6" value="可省略，直接可由前面得曲线&lt;div&gt;根据细节幅值映射出增益倍数&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="43" width="180" height="40" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
