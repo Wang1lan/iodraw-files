@@ -109,7 +109,7 @@
         <mxCell id="oxrEA6B7rAVPD9y72zY3-26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="oxrEA6B7rAVPD9y72zY3-25" target="oxrEA6B7rAVPD9y72zY3-22">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="oxrEA6B7rAVPD9y72zY3-25" value="全局增益系数1" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="oxrEA6B7rAVPD9y72zY3-25" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;全局增益系数1&lt;/font&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="978.5" y="320" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="oxrEA6B7rAVPD9y72zY3-47" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="oxrEA6B7rAVPD9y72zY3-27" target="oxrEA6B7rAVPD9y72zY3-29">
@@ -145,7 +145,7 @@
         <mxCell id="oxrEA6B7rAVPD9y72zY3-55" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="oxrEA6B7rAVPD9y72zY3-54" target="oxrEA6B7rAVPD9y72zY3-52">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="oxrEA6B7rAVPD9y72zY3-54" value="全局增益系数2" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="oxrEA6B7rAVPD9y72zY3-54" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;全局增益系数2&lt;/font&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="860" y="480" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="oxrEA6B7rAVPD9y72zY3-66" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="oxrEA6B7rAVPD9y72zY3-56" target="oxrEA6B7rAVPD9y72zY3-65">
