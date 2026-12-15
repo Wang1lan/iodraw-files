@@ -13,8 +13,8 @@
         <mxCell id="oxrEA6B7rAVPD9y72zY3-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="oxrEA6B7rAVPD9y72zY3-1" target="oxrEA6B7rAVPD9y72zY3-3">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="430" y="420" />
-              <mxPoint x="430" y="120" />
+              <mxPoint x="420" y="420" />
+              <mxPoint x="420" y="120" />
             </Array>
           </mxGeometry>
         </mxCell>
