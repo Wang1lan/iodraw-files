@@ -160,7 +160,7 @@
         <mxCell id="oxrEA6B7rAVPD9y72zY3-65" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Y通道的增强图像&lt;/font&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="912.5" y="760" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="oxrEA6B7rAVPD9y72zY3-67" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="oxrEA6B7rAVPD9y72zY3-67" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;RGB&lt;/font&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1112.5" y="760" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
