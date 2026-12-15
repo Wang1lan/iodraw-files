@@ -27,7 +27,7 @@
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="279" y="510" />
-              <mxPoint x="562" y="510" />
+              <mxPoint x="533" y="510" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -117,7 +117,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="oxrEA6B7rAVPD9y72zY3-33" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;结构轮廓&lt;/font&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="629" y="560" width="120" height="60" as="geometry" />
+          <mxGeometry x="604" y="560" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="oxrEA6B7rAVPD9y72zY3-35" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;非线性映射&lt;/font&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="796" y="560" width="120" height="60" as="geometry" />
