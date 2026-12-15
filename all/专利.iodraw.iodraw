@@ -71,7 +71,8 @@
         <mxCell id="oxrEA6B7rAVPD9y72zY3-23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="oxrEA6B7rAVPD9y72zY3-18" target="oxrEA6B7rAVPD9y72zY3-22">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="690" y="551" />
+              <mxPoint x="790" y="420" />
+              <mxPoint x="790" y="420" />
             </Array>
           </mxGeometry>
         </mxCell>
