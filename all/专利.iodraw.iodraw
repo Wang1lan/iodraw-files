@@ -58,7 +58,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="oxrEA6B7rAVPD9y72zY3-8" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;计算结构&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;张量矩阵&lt;/font&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="810" y="220" width="120" height="60" as="geometry" />
+          <mxGeometry x="844" y="220" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="oxrEA6B7rAVPD9y72zY3-40" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="oxrEA6B7rAVPD9y72zY3-10" target="oxrEA6B7rAVPD9y72zY3-12">
           <mxGeometry relative="1" as="geometry" />
