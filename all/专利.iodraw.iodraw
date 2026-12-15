@@ -74,7 +74,7 @@
         <mxCell id="oxrEA6B7rAVPD9y72zY3-22" value="×" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
           <mxGeometry x="817.5" y="397.5" width="45" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="oxrEA6B7rAVPD9y72zY3-25" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="oxrEA6B7rAVPD9y72zY3-25" value="全局增益系数" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="770" y="310" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
