@@ -58,8 +58,14 @@
         <mxCell id="oxrEA6B7rAVPD9y72zY3-16" value="带通滤波提取&lt;div&gt;细节纹理&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="402" y="390" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="oxrEA6B7rAVPD9y72zY3-21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="oxrEA6B7rAVPD9y72zY3-18" target="oxrEA6B7rAVPD9y72zY3-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="oxrEA6B7rAVPD9y72zY3-18" value="对细节纹理进行&lt;div&gt;非线性映射&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="590" y="390" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oxrEA6B7rAVPD9y72zY3-20" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="790" y="390" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
