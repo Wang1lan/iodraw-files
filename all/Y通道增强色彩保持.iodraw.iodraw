@@ -70,6 +70,9 @@
         <mxCell id="eg_yWf8EvU7AOhp5rXYw-21" value="彩色细节ΔRGB" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="620" y="560" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="eg_yWf8EvU7AOhp5rXYw-23" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="740" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
