@@ -16,7 +16,7 @@
         <mxCell id="eg_yWf8EvU7AOhp5rXYw-2" value="BT.709 → Y" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="320" y="200" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="eg_yWf8EvU7AOhp5rXYw-4" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="eg_yWf8EvU7AOhp5rXYw-4" value="15×15带通" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="200" y="320" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
