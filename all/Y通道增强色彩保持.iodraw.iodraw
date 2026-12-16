@@ -28,7 +28,7 @@
         <mxCell id="eg_yWf8EvU7AOhp5rXYw-6" value="梯度权重矩阵W" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="380" y="320" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="eg_yWf8EvU7AOhp5rXYw-8" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="eg_yWf8EvU7AOhp5rXYw-8" value="结构非线性映射" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="230" y="430" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
