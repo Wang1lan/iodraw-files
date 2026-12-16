@@ -7,7 +7,7 @@
         <mxCell id="eg_yWf8EvU7AOhp5rXYw-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="eg_yWf8EvU7AOhp5rXYw-1" target="eg_yWf8EvU7AOhp5rXYw-2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="eg_yWf8EvU7AOhp5rXYw-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="eg_yWf8EvU7AOhp5rXYw-1" target="eg_yWf8EvU7AOhp5rXYw-14">
+        <mxCell id="eg_yWf8EvU7AOhp5rXYw-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="eg_yWf8EvU7AOhp5rXYw-1" target="eg_yWf8EvU7AOhp5rXYw-14">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="eg_yWf8EvU7AOhp5rXYw-1" value="RawRGB" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
@@ -47,7 +47,7 @@
           <mxGeometry x="230" y="650" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="eg_yWf8EvU7AOhp5rXYw-14" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="470" y="220" width="120" height="60" as="geometry" />
+          <mxGeometry x="640" y="200" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
