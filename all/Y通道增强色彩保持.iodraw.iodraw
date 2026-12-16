@@ -10,8 +10,14 @@
         <mxCell id="eg_yWf8EvU7AOhp5rXYw-1" value="RawRGB" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="470" y="80" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="eg_yWf8EvU7AOhp5rXYw-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="eg_yWf8EvU7AOhp5rXYw-2" target="eg_yWf8EvU7AOhp5rXYw-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="eg_yWf8EvU7AOhp5rXYw-2" value="BT.709 → Y" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="320" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="eg_yWf8EvU7AOhp5rXYw-4" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="320" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
