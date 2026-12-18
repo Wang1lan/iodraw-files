@@ -294,16 +294,16 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="nCxoD8GmnMsy83HebsyC-1" value="RawRGB" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="45" y="250" width="120" height="60" as="geometry" />
+          <mxGeometry x="80" y="180" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="nCxoD8GmnMsy83HebsyC-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nCxoD8GmnMsy83HebsyC-2" target="nCxoD8GmnMsy83HebsyC-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="nCxoD8GmnMsy83HebsyC-2" value="R\G\B三通道" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="245" y="250" width="120" height="60" as="geometry" />
+          <mxGeometry x="280" y="180" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="nCxoD8GmnMsy83HebsyC-5" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="465" y="200" width="120" height="60" as="geometry" />
+        <mxCell id="nCxoD8GmnMsy83HebsyC-5" value="11×11轮廓提取模块" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="130" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
