@@ -181,7 +181,7 @@
         <mxCell id="BValVy5lm31dGPVyULT0-39" value="MidGain" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="80" y="390" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="BValVy5lm31dGPVyULT0-42" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+        <mxCell id="BValVy5lm31dGPVyULT0-42" value="&amp;lt;&amp;lt;1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
           <mxGeometry x="290" y="397.5" width="45" height="45" as="geometry" />
         </mxCell>
       </root>
