@@ -305,8 +305,8 @@
         <mxCell id="nCxoD8GmnMsy83HebsyC-5" value="11×11轮廓提取模块" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="500" y="80" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="nCxoD8GmnMsy83HebsyC-7" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="470" y="180" width="120" height="60" as="geometry" />
+        <mxCell id="nCxoD8GmnMsy83HebsyC-7" value="9×9纹理提取模块" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="180" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
