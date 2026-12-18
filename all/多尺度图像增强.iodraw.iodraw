@@ -214,6 +214,9 @@
         <mxCell id="BValVy5lm31dGPVyULT0-48" value="MidGain_2" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="450" y="390" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="BValVy5lm31dGPVyULT0-51" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="450" y="490" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
