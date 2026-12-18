@@ -132,7 +132,7 @@
             <mxRectangle width="127" height="70" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="BValVy5lm31dGPVyULT0-29" value="" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;" vertex="1" parent="BValVy5lm31dGPVyULT0-24">
+        <mxCell id="BValVy5lm31dGPVyULT0-29" value="标定获得" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;" vertex="1" parent="BValVy5lm31dGPVyULT0-24">
           <mxGeometry x="507" width="126" height="70" as="geometry">
             <mxRectangle width="126" height="70" as="alternateBounds" />
           </mxGeometry>
