@@ -175,8 +175,8 @@
             <mxRectangle width="127" height="70" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="BValVy5lm31dGPVyULT0-38" value="注：后面两个高、低阈值必须满足：0&amp;lt;GLow&amp;lt;GHigh，且GHigh - GLow &amp;gt;= 0.003" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="145" y="548" width="450" height="30" as="geometry" />
+        <mxCell id="BValVy5lm31dGPVyULT0-38" value="&lt;font style=&quot;font-size: 15px;&quot; color=&quot;#ff0000&quot;&gt;注：后面两个高、低阈值必须满足：0&amp;lt;GLow&amp;lt;GHigh，且GHigh - GLow &amp;gt;= 0.003&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="90" y="548" width="560" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
