@@ -299,6 +299,9 @@
         <mxCell id="nCxoD8GmnMsy83HebsyC-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="nCxoD8GmnMsy83HebsyC-2" target="nCxoD8GmnMsy83HebsyC-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="nCxoD8GmnMsy83HebsyC-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nCxoD8GmnMsy83HebsyC-2" target="nCxoD8GmnMsy83HebsyC-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="nCxoD8GmnMsy83HebsyC-2" value="R\G\B三通道" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="280" y="180" width="120" height="60" as="geometry" />
         </mxCell>
