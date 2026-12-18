@@ -5,10 +5,10 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="BValVy5lm31dGPVyULT0-1" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;多尺度增强设定四个由用户可调节的输入参数：&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=20;" vertex="1" parent="1">
-          <mxGeometry x="239" y="81" width="440" height="40" as="geometry" />
+          <mxGeometry x="239" y="82" width="440" height="40" as="geometry" />
         </mxCell>
         <mxCell id="BValVy5lm31dGPVyULT0-2" value="" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fontSize=15;" vertex="1" parent="1">
-          <mxGeometry x="239" y="141" width="760" height="350" as="geometry" />
+          <mxGeometry x="239" y="142" width="760" height="350" as="geometry" />
         </mxCell>
         <mxCell id="BValVy5lm31dGPVyULT0-3" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=15;" vertex="1" parent="BValVy5lm31dGPVyULT0-2">
           <mxGeometry width="760" height="70" as="geometry" />
@@ -176,7 +176,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="BValVy5lm31dGPVyULT0-38" value="&lt;font style=&quot;font-size: 15px;&quot; color=&quot;#ff0000&quot;&gt;注：后面两个高、低阈值必须满足：0&amp;lt;GLow&amp;lt;GHigh，且GHigh - GLow &amp;gt;= 0.003&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="90" y="548" width="560" height="30" as="geometry" />
+          <mxGeometry x="239" y="511" width="560" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
