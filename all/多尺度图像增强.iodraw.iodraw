@@ -472,6 +472,11 @@
         <mxCell id="x9Wiggz6fOwz7MEMZWrM-26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="x9Wiggz6fOwz7MEMZWrM-16" target="x9Wiggz6fOwz7MEMZWrM-25">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="x9Wiggz6fOwz7MEMZWrM-27" value="u12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="x9Wiggz6fOwz7MEMZWrM-26">
+          <mxGeometry y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="x9Wiggz6fOwz7MEMZWrM-16" value="&lt;b&gt;&lt;i&gt;&lt;font color=&quot;#ff0000&quot;&gt;融合模块&lt;/font&gt;&lt;/i&gt;&lt;/b&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1080" y="390" width="120" height="60" as="geometry" />
         </mxCell>
