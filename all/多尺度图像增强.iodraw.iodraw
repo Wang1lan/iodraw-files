@@ -431,7 +431,7 @@
         <mxCell id="x9Wiggz6fOwz7MEMZWrM-10" value="&lt;b&gt;&lt;i&gt;&lt;font color=&quot;#ff0000&quot;&gt;自适应权重计算模块&lt;/font&gt;&lt;/i&gt;&lt;/b&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="880" y="379" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="x9Wiggz6fOwz7MEMZWrM-13" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="x9Wiggz6fOwz7MEMZWrM-13" value="Wq" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1080" y="379" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
