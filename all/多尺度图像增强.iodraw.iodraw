@@ -335,7 +335,7 @@
         <mxCell id="b1kpCO-2tIuWtwaByAQ--4" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="280" y="320" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="b1kpCO-2tIuWtwaByAQ--6" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="b1kpCO-2tIuWtwaByAQ--6" value="AccMid" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="680" y="110" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
