@@ -310,6 +310,11 @@
             </Array>
           </mxGeometry>
         </mxCell>
+        <mxCell id="x9Wiggz6fOwz7MEMZWrM-24" value="u12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="x9Wiggz6fOwz7MEMZWrM-23">
+          <mxGeometry x="0.1982" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="nCxoD8GmnMsy83HebsyC-1" value="RGB_X12" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="80" y="180" width="120" height="60" as="geometry" />
         </mxCell>
