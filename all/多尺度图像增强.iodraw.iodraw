@@ -301,6 +301,9 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="x9Wiggz6fOwz7MEMZWrM-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="nCxoD8GmnMsy83HebsyC-1" target="x9Wiggz6fOwz7MEMZWrM-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="nCxoD8GmnMsy83HebsyC-1" value="RGB_X12" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="80" y="180" width="120" height="60" as="geometry" />
         </mxCell>
