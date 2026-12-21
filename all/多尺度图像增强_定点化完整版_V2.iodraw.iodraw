@@ -2419,7 +2419,7 @@
           <mxGeometry x="881" y="1184" width="758" height="455" as="geometry" />
         </mxCell>
         <mxCell id="4PblECC9sjIblwYpVgBA-2" value="&lt;font color=&quot;#ff0000&quot; style=&quot;font-size: 15px;&quot;&gt;&lt;i&gt;带通核卷积滤波的便捷计算公式说明&lt;/i&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="640" y="1518" width="260" height="30" as="geometry" />
+          <mxGeometry x="535" y="1170" width="260" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
