@@ -2422,7 +2422,10 @@
           <mxGeometry x="161" y="1245" width="625" height="393.79" as="geometry" />
         </mxCell>
         <mxCell id="4PblECC9sjIblwYpVgBA-4" value="结构轮廓层" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="130" y="748" width="80" height="30" as="geometry" />
+          <mxGeometry x="116" y="765" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4PblECC9sjIblwYpVgBA-5" value="Text" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="115" y="1058" width="50" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
