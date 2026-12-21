@@ -408,6 +408,9 @@
         <mxCell id="b1kpCO-2tIuWtwaByAQ--18" value="&lt;b&gt;&lt;i&gt;&lt;font color=&quot;#ff0000&quot;&gt;梯度幅值模块&lt;/font&gt;&lt;/i&gt;&lt;/b&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="480" y="379" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="x9Wiggz6fOwz7MEMZWrM-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="x9Wiggz6fOwz7MEMZWrM-1" target="x9Wiggz6fOwz7MEMZWrM-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="x9Wiggz6fOwz7MEMZWrM-1" value="Jc" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="680" y="379" width="120" height="60" as="geometry" />
         </mxCell>
@@ -416,6 +419,9 @@
         </mxCell>
         <mxCell id="x9Wiggz6fOwz7MEMZWrM-7" value="FineD_q7" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1080" y="250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="x9Wiggz6fOwz7MEMZWrM-10" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="379" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
