@@ -417,7 +417,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="x9Wiggz6fOwz7MEMZWrM-1" value="Jc" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="680" y="379" width="120" height="60" as="geometry" />
+          <mxGeometry x="480" y="510" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="x9Wiggz6fOwz7MEMZWrM-4" value="MidD_q7" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1080" y="110" width="120" height="60" as="geometry" />
@@ -434,7 +434,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="x9Wiggz6fOwz7MEMZWrM-10" value="&lt;b&gt;&lt;i&gt;&lt;font color=&quot;#ff0000&quot;&gt;自适应权重计算模块&lt;/font&gt;&lt;/i&gt;&lt;/b&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="880" y="379" width="120" height="60" as="geometry" />
+          <mxGeometry x="680" y="510" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="x9Wiggz6fOwz7MEMZWrM-13" value="Wq" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1080" y="379" width="120" height="60" as="geometry" />
