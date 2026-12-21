@@ -463,7 +463,7 @@
         </mxCell>
         <mxCell id="x9Wiggz6fOwz7MEMZWrM-22" value="u16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="x9Wiggz6fOwz7MEMZWrM-19">
           <mxGeometry x="-0.0166" y="-1" relative="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="-19" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="x9Wiggz6fOwz7MEMZWrM-13" value="Wq" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
