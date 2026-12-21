@@ -483,7 +483,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="x9Wiggz6fOwz7MEMZWrM-25" value="out12" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="x9Wiggz6fOwz7MEMZWrM-25" value="&lt;font color=&quot;#ff0000&quot;&gt;out12&lt;/font&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1280" y="390" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
