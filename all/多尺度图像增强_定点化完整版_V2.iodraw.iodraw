@@ -1337,7 +1337,7 @@
             <mxRectangle width="54" height="28" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="p3_groups_r0_c2" value="cM" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=13;fontStyle=1;" parent="p3_groups_r0" vertex="1">
+        <mxCell id="p3_groups_r0_c2" value="cM(q)" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=13;fontStyle=1;" parent="p3_groups_r0" vertex="1">
           <mxGeometry x="98" width="90" height="28" as="geometry">
             <mxRectangle width="90" height="28" as="alternateBounds" />
           </mxGeometry>
@@ -1352,7 +1352,7 @@
             <mxRectangle width="88" height="28" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="p3_groups_r0_c5" value="cF" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=13;fontStyle=1;" parent="p3_groups_r0" vertex="1">
+        <mxCell id="p3_groups_r0_c5" value="cF(m)" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=13;fontStyle=1;" parent="p3_groups_r0" vertex="1">
           <mxGeometry x="329" width="90" height="28" as="geometry">
             <mxRectangle width="90" height="28" as="alternateBounds" />
           </mxGeometry>
