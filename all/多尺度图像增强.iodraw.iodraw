@@ -349,8 +349,8 @@
         <mxCell id="b1kpCO-2tIuWtwaByAQ--9" value="AccFine" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="680" y="250" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="b1kpCO-2tIuWtwaByAQ--12" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="850" y="180" width="120" height="60" as="geometry" />
+        <mxCell id="b1kpCO-2tIuWtwaByAQ--12" value="&lt;b&gt;&lt;i&gt;&lt;font color=&quot;#ff0000&quot;&gt;细节映射模块&lt;/font&gt;&lt;/i&gt;&lt;/b&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="180" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
