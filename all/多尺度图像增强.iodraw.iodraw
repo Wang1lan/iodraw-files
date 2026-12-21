@@ -315,6 +315,9 @@
         <mxCell id="nCxoD8GmnMsy83HebsyC-2" value="R\G\B三通道" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="280" y="180" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="b1kpCO-2tIuWtwaByAQ--7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="nCxoD8GmnMsy83HebsyC-9" target="b1kpCO-2tIuWtwaByAQ--6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="nCxoD8GmnMsy83HebsyC-9" value="&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;&lt;i&gt;细节层提取模块&lt;/i&gt;&lt;/b&gt;&lt;/font&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="480" y="180" width="120" height="60" as="geometry" />
         </mxCell>
@@ -326,6 +329,9 @@
         </mxCell>
         <mxCell id="b1kpCO-2tIuWtwaByAQ--4" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="280" y="320" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="b1kpCO-2tIuWtwaByAQ--6" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="180" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
