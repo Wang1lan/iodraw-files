@@ -301,7 +301,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="nCxoD8GmnMsy83HebsyC-1" value="RawRGB" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+        <mxCell id="nCxoD8GmnMsy83HebsyC-1" value="x12" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="80" y="180" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="nCxoD8GmnMsy83HebsyC-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="nCxoD8GmnMsy83HebsyC-2" target="nCxoD8GmnMsy83HebsyC-9" edge="1">
@@ -447,7 +447,7 @@
         <mxCell id="x9Wiggz6fOwz7MEMZWrM-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="x9Wiggz6fOwz7MEMZWrM-13" target="x9Wiggz6fOwz7MEMZWrM-16">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="x9Wiggz6fOwz7MEMZWrM-22" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="x9Wiggz6fOwz7MEMZWrM-19">
+        <mxCell id="x9Wiggz6fOwz7MEMZWrM-22" value="u16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="x9Wiggz6fOwz7MEMZWrM-19">
           <mxGeometry x="-0.0166" y="-1" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
