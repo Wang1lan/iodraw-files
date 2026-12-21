@@ -345,6 +345,9 @@
         <mxCell id="b1kpCO-2tIuWtwaByAQ--1" value="&lt;font color=&quot;#ff0000&quot;&gt;&lt;i&gt;&lt;b&gt;亮度图提取模块&lt;/b&gt;&lt;/i&gt;&lt;/font&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="80" y="320" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="b1kpCO-2tIuWtwaByAQ--19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="b1kpCO-2tIuWtwaByAQ--4" target="b1kpCO-2tIuWtwaByAQ--18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="b1kpCO-2tIuWtwaByAQ--4" value="Y625" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="280" y="320" width="120" height="60" as="geometry" />
         </mxCell>
@@ -372,6 +375,9 @@
         </mxCell>
         <mxCell id="b1kpCO-2tIuWtwaByAQ--12" value="&lt;b&gt;&lt;i&gt;&lt;font color=&quot;#ff0000&quot;&gt;细节映射模块&lt;/font&gt;&lt;/i&gt;&lt;/b&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="880" y="180" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="b1kpCO-2tIuWtwaByAQ--18" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="320" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
