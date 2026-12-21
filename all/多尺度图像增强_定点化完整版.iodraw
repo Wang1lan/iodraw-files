@@ -112,7 +112,7 @@
         <mxCell id="BValVy5lm31dGPVyULT0-24" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=15;" parent="BValVy5lm31dGPVyULT0-2" vertex="1">
           <mxGeometry y="120" width="760" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="BValVy5lm31dGPVyULT0-25" value="GLow" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;" parent="BValVy5lm31dGPVyULT0-24" vertex="1">
+        <mxCell id="BValVy5lm31dGPVyULT0-25" value="GLow (L)" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;" parent="BValVy5lm31dGPVyULT0-24" vertex="1">
           <mxGeometry width="127" height="40" as="geometry">
             <mxRectangle width="127" height="40" as="alternateBounds" />
           </mxGeometry>
