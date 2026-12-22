@@ -2596,7 +2596,7 @@
           <mxGeometry x="70" y="740" width="230" height="32" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-41" value="a &amp;lt; 64 时 k = 0。其余区间每翻倍分为 32 段，k 每次加 1。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="340" y="741" width="370" height="30" as="geometry" />
+          <mxGeometry x="320" y="742" width="370" height="30" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-42" value="I" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="s20" parent="1">
           <mxGeometry x="70" y="807" width="110" height="60" as="geometry" />
@@ -3064,6 +3064,9 @@
             <mxPoint x="8.125" y="243.75" as="sourcePoint" />
             <mxPoint x="1300" y="243.75" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="kl6OXHWIUcIrkiVGEsPk-6" value="Text" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="815" y="738" width="50" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
