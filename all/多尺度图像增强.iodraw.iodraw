@@ -3554,7 +3554,7 @@
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-85" value="输出范围为 0～2,559,375。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
           <mxGeometry x="978" y="976" width="172" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="p0hSgLv_pljDAUqc8Wnj-87" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="p0hSgLv_pljDAUqc8Wnj-87" value="r7" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="760" y="580" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
