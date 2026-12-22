@@ -3123,6 +3123,11 @@
         <mxCell id="J0XNE_Zm9ewGNSCUeL7x-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="J0XNE_Zm9ewGNSCUeL7x-9" target="J0XNE_Zm9ewGNSCUeL7x-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="J0XNE_Zm9ewGNSCUeL7x-37" value="u30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="J0XNE_Zm9ewGNSCUeL7x-7">
+          <mxGeometry x="0.039" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="J0XNE_Zm9ewGNSCUeL7x-9" value="mag" style="whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="427" y="657" width="120" height="60" as="geometry" />
         </mxCell>
@@ -3145,7 +3150,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="J0XNE_Zm9ewGNSCUeL7x-15" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;2^(14 - 1)&lt;/font&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="J0XNE_Zm9ewGNSCUeL7x-15" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;2^(11 - 1)&lt;/font&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="625" y="777" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="J0XNE_Zm9ewGNSCUeL7x-16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="J0XNE_Zm9ewGNSCUeL7x-18" target="J0XNE_Zm9ewGNSCUeL7x-21">
