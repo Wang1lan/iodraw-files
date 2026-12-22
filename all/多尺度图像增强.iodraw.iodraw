@@ -2437,7 +2437,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="y6q9LC0jdhi785wKVoxe" name="非线性映射模块">
-    <mxGraphModel dx="1668" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="0" shadow="0">
+    <mxGraphModel dx="1428" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -3065,8 +3065,8 @@
             <mxPoint x="1300" y="243.75" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="kl6OXHWIUcIrkiVGEsPk-6" value="红色框内的步骤对应右侧示例中的第1、2、3、4步" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="695" y="738" width="290" height="30" as="geometry" />
+        <mxCell id="kl6OXHWIUcIrkiVGEsPk-6" value="&lt;font color=&quot;#ff0000&quot; style=&quot;font-size: 14px;&quot;&gt;红色框内的步骤对应右侧示例中的第1、2、3、4步&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="675" y="738" width="330" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
