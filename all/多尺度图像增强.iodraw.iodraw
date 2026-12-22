@@ -2587,7 +2587,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-39" value="有符号舍入先取绝对值，加 2ⁿ⁻¹ 后右移 n 位，再恢复符号。Mid 和 Fine 的 n 分别为 14 和 11，半码时远离零。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="80" y="401" width="1460" height="30" as="geometry" />
+          <mxGeometry x="80" y="401" width="690" height="30" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-40" value="分段寻址与查表" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=15;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="80" y="456" width="230" height="32" as="geometry" />
