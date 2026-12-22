@@ -2732,10 +2732,10 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-77" value="段内线性插值" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=15;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="80" y="1071" width="230" height="32" as="geometry" />
+          <mxGeometry x="80" y="1080" width="230" height="32" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-78" value="word 高 17 位为左端值 y0，低 10 位为增量 dy。k = 0 时，offset 与舍入偏置均为 0。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="350" y="1072" width="530" height="30" as="geometry" />
+          <mxGeometry x="350" y="1081" width="530" height="30" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-79" value="a" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u19" parent="1">
           <mxGeometry x="80" y="1156" width="110" height="52" as="geometry" />
