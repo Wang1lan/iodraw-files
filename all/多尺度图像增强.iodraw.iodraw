@@ -3065,8 +3065,8 @@
             <mxPoint x="1300" y="243.75" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="kl6OXHWIUcIrkiVGEsPk-6" value="&lt;font color=&quot;#ff0000&quot; style=&quot;font-size: 14px;&quot;&gt;红色框内的步骤对应右侧示例中的第1、2、3、4步&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="675" y="738" width="330" height="30" as="geometry" />
+        <mxCell id="kl6OXHWIUcIrkiVGEsPk-6" value="&lt;font color=&quot;#ff0000&quot; style=&quot;font-size: 14px;&quot;&gt;红色框内的步骤对应右侧示例中的第1、2、3、4步&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="kl6OXHWIUcIrkiVGEsPk-1">
+          <mxGeometry x="40" y="150" width="330" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
