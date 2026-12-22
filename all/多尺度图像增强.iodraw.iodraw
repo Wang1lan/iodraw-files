@@ -2906,9 +2906,6 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="XoMwE8LQLINs7mXnL40x-124" value="离线用 481 个节点生成 480 段。节点横坐标 x = a × 2ⁿ / S，Mid 取n = 14， S = 2066281；Fine 取 n = 11；S = 231896。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="525" y="1398" width="845" height="30" as="geometry" />
-        </mxCell>
         <mxCell id="wac5DOYA_ZNo-As9dpfn-2" value="&lt;font color=&quot;#ff0000&quot; style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;&lt;i&gt;LUT表的建立和查表说明&lt;/i&gt;&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="1680" y="102" width="220" height="40" as="geometry" />
         </mxCell>
@@ -3094,6 +3091,9 @@
             <mxPoint x="8.5" y="370.5" as="sourcePoint" />
             <mxPoint x="1359.9999999999998" y="370.5" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="XoMwE8LQLINs7mXnL40x-124" value="离线用 481 个节点生成 480 段。节点横坐标 x = a × 2ⁿ / S，Mid 取n = 14， S = 2066281；Fine 取 n = 11；S = 231896。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="kl6OXHWIUcIrkiVGEsPk-7">
+          <mxGeometry x="460" y="240" width="760" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
