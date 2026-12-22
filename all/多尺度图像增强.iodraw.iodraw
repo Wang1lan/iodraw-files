@@ -3212,7 +3212,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="J0XNE_Zm9ewGNSCUeL7x-31" value="AccMid_x&amp;lt;0" style="rhombus;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1">
+        <mxCell id="J0XNE_Zm9ewGNSCUeL7x-31" value="AccFine_x&amp;lt;0" style="rhombus;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="1154" y="767" width="130" height="80" as="geometry" />
         </mxCell>
         <mxCell id="J0XNE_Zm9ewGNSCUeL7x-32" value="y = -v" style="whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1">
