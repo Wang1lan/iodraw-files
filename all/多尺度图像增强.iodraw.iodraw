@@ -2442,28 +2442,28 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="XoMwE8LQLINs7mXnL40x-1" value="非线性映射模块" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=18;fontStyle=3;fontColor=#ff0000;" vertex="1" parent="1">
-          <mxGeometry x="80" y="62" width="246" height="40" as="geometry" />
+          <mxGeometry x="79" y="30" width="246" height="40" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-2" value="R、G、B 逐通道计算。两路查表和插值方法相同，各用一张 480 × 27 位 ROM。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="350" y="67" width="1080" height="30" as="geometry" />
+          <mxGeometry x="349" y="35" width="1080" height="30" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-3" value="AccMid&lt;br&gt;F21" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#ff0000;" vertex="1" comenType="s34" comenPort="in" comenNet="AccMid" parent="1">
-          <mxGeometry x="80" y="152" width="120" height="60" as="geometry" />
+          <mxGeometry x="79" y="120" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-4" value="舍入右移 14 位" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="s20" parent="1">
-          <mxGeometry x="309" y="152" width="154" height="60" as="geometry" />
+          <mxGeometry x="308" y="120" width="154" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-5" value="I = MidIndex&lt;br&gt;|I| ≤ 516444" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="s20" parent="1">
-          <mxGeometry x="556" y="152" width="148" height="60" as="geometry" />
+          <mxGeometry x="555" y="120" width="148" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-6" value="分段查表与插值&lt;br&gt;midROM27" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#ff0000;fontStyle=3;" vertex="1" comenType="u17" parent="1">
-          <mxGeometry x="825" y="152" width="160" height="60" as="geometry" />
+          <mxGeometry x="824" y="120" width="160" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-7" value="恢复符号&lt;br&gt;I &amp;lt; 0 时取负" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="s18" parent="1">
-          <mxGeometry x="1106" y="152" width="140" height="60" as="geometry" />
+          <mxGeometry x="1105" y="120" width="140" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-8" value="MidD_q7&lt;br&gt;F7" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#ff0000;" vertex="1" comenType="s18" comenPort="out" comenNet="MidD_q7" parent="1">
-          <mxGeometry x="1408" y="152" width="144" height="60" as="geometry" />
+          <mxGeometry x="1407" y="120" width="144" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-9" value="" style="rounded=0;html=1;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;edgeStyle=orthogonalEdgeStyle;jettySize=auto;endArrow=classic;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="XoMwE8LQLINs7mXnL40x-3" target="XoMwE8LQLINs7mXnL40x-4">
           <mxGeometry relative="1" as="geometry" />
@@ -2508,8 +2508,8 @@
         <mxCell id="XoMwE8LQLINs7mXnL40x-19" value="" style="rounded=0;html=1;endFill=1;exitX=0.5;exitY=0;entryX=0.5;entryY=0;noEdgeStyle=1;jettySize=auto;endArrow=classic;exitPerimeter=0;entryPerimeter=0;" edge="1" comenControl="1" parent="1" source="XoMwE8LQLINs7mXnL40x-5" target="XoMwE8LQLINs7mXnL40x-7">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="630" y="117" />
-              <mxPoint x="1176" y="117" />
+              <mxPoint x="629" y="85" />
+              <mxPoint x="1175" y="85" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -2519,22 +2519,22 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-21" value="AccFine&lt;br&gt;F18" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#ff0000;" vertex="1" comenType="s31" comenPort="in" comenNet="AccFine" parent="1">
-          <mxGeometry x="80" y="282" width="120" height="60" as="geometry" />
+          <mxGeometry x="79" y="250" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-22" value="舍入右移 11 位" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="s20" parent="1">
-          <mxGeometry x="309" y="282" width="154" height="60" as="geometry" />
+          <mxGeometry x="308" y="250" width="154" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-23" value="I = FineIndex&lt;br&gt;|I| ≤ 463679" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="s20" parent="1">
-          <mxGeometry x="556" y="282" width="148" height="60" as="geometry" />
+          <mxGeometry x="555" y="250" width="148" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-24" value="分段查表与插值&lt;br&gt;fineROM27" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#ff0000;fontStyle=3;" vertex="1" comenType="u17" parent="1">
-          <mxGeometry x="825" y="282" width="160" height="60" as="geometry" />
+          <mxGeometry x="824" y="250" width="160" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-25" value="恢复符号&lt;br&gt;I &amp;lt; 0 时取负" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="s18" parent="1">
-          <mxGeometry x="1106" y="282" width="140" height="60" as="geometry" />
+          <mxGeometry x="1105" y="250" width="140" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-26" value="FineD_q7&lt;br&gt;F7" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#ff0000;" vertex="1" comenType="s18" comenPort="out" comenNet="FineD_q7" parent="1">
-          <mxGeometry x="1408" y="282" width="144" height="60" as="geometry" />
+          <mxGeometry x="1407" y="250" width="144" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-27" value="" style="rounded=0;html=1;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;edgeStyle=orthogonalEdgeStyle;jettySize=auto;endArrow=classic;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="XoMwE8LQLINs7mXnL40x-21" target="XoMwE8LQLINs7mXnL40x-22">
           <mxGeometry relative="1" as="geometry" />
@@ -2579,8 +2579,8 @@
         <mxCell id="XoMwE8LQLINs7mXnL40x-37" value="" style="rounded=0;html=1;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=1;noEdgeStyle=1;jettySize=auto;endArrow=classic;exitPerimeter=0;entryPerimeter=0;" edge="1" comenControl="1" parent="1" source="XoMwE8LQLINs7mXnL40x-23" target="XoMwE8LQLINs7mXnL40x-25">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="630" y="377" />
-              <mxPoint x="1176" y="377" />
+              <mxPoint x="629" y="345" />
+              <mxPoint x="1175" y="345" />
             </Array>
           </mxGeometry>
         </mxCell>
