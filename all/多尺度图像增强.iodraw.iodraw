@@ -2437,7 +2437,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="y6q9LC0jdhi785wKVoxe" name="非线性映射模块">
-    <mxGraphModel dx="1609" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="0" shadow="0">
+    <mxGraphModel dx="1110" dy="522" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -3101,13 +3101,8 @@
         <mxCell id="J0XNE_Zm9ewGNSCUeL7x-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="J0XNE_Zm9ewGNSCUeL7x-3" target="J0XNE_Zm9ewGNSCUeL7x-6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="J0XNE_Zm9ewGNSCUeL7x-2" value="s34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="J0XNE_Zm9ewGNSCUeL7x-1">
-          <mxGeometry x="0.05" y="2" relative="1" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="J0XNE_Zm9ewGNSCUeL7x-34" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="J0XNE_Zm9ewGNSCUeL7x-1">
-          <mxGeometry x="0.1" y="-3" relative="1" as="geometry">
+        <mxCell id="J0XNE_Zm9ewGNSCUeL7x-35" value="s31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="J0XNE_Zm9ewGNSCUeL7x-1">
+          <mxGeometry x="0.025" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
@@ -3116,11 +3111,6 @@
         </mxCell>
         <mxCell id="J0XNE_Zm9ewGNSCUeL7x-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="J0XNE_Zm9ewGNSCUeL7x-6" target="J0XNE_Zm9ewGNSCUeL7x-9">
           <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="J0XNE_Zm9ewGNSCUeL7x-5" value="u33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="J0XNE_Zm9ewGNSCUeL7x-4">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
         </mxCell>
         <mxCell id="J0XNE_Zm9ewGNSCUeL7x-6" value="abs" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" comenType="u19" parent="1">
           <mxGeometry x="279" y="657" width="70" height="60" as="geometry" />
