@@ -3233,7 +3233,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-1" value="亮度图提取模块" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=18;fontStyle=3;fontColor=#ff0000;" vertex="1" parent="1">
-          <mxGeometry x="80" y="62" width="246" height="40" as="geometry" />
+          <mxGeometry x="80" y="62" width="150" height="40" as="geometry" />
         </mxCell>
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-2" value="使用原图中同一像素的 R、G、B，保留亮度分子 Y625。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
           <mxGeometry x="350" y="67" width="360" height="30" as="geometry" />
