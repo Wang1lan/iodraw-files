@@ -3554,7 +3554,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-83" value="corr = (7R + B + 4) &amp;gt;&amp;gt; 3" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="978" y="892" width="575" height="30" as="geometry" />
+          <mxGeometry x="978" y="892" width="172" height="30" as="geometry" />
         </mxCell>
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-84" value="Y625 = 132R + 447G + 45B + corr" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
           <mxGeometry x="978" y="934" width="575" height="30" as="geometry" />
