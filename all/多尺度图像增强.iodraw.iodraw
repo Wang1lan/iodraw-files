@@ -3413,7 +3413,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-47" value="舍入修正" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=15;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="80" y="636" width="100" height="28" as="geometry" />
+          <mxGeometry x="90" y="650" width="100" height="28" as="geometry" />
         </mxCell>
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-48" value="R" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u12" parent="1">
           <mxGeometry x="80" y="750" width="120" height="60" as="geometry" />
@@ -3553,14 +3553,17 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="p0hSgLv_pljDAUqc8Wnj-83" value="corr = (7R + B + 4) &amp;gt;&amp;gt; 3" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="978" y="892" width="172" height="30" as="geometry" />
+        <mxCell id="p0hSgLv_pljDAUqc8Wnj-86" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="978" y="892" width="222" height="114" as="geometry" />
         </mxCell>
-        <mxCell id="p0hSgLv_pljDAUqc8Wnj-84" value="Y625 = 132R + 447G + 45B + corr" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="978" y="934" width="222" height="30" as="geometry" />
+        <mxCell id="p0hSgLv_pljDAUqc8Wnj-83" value="corr = (7R + B + 4) &amp;gt;&amp;gt; 3" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="p0hSgLv_pljDAUqc8Wnj-86">
+          <mxGeometry width="172" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="p0hSgLv_pljDAUqc8Wnj-85" value="输出范围为 0～2,559,375。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="978" y="976" width="172" height="30" as="geometry" />
+        <mxCell id="p0hSgLv_pljDAUqc8Wnj-84" value="Y625 = 132R + 447G + 45B + corr" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="p0hSgLv_pljDAUqc8Wnj-86">
+          <mxGeometry y="42" width="222" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p0hSgLv_pljDAUqc8Wnj-85" value="输出范围为 0～2,559,375。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="p0hSgLv_pljDAUqc8Wnj-86">
+          <mxGeometry y="84" width="172" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
