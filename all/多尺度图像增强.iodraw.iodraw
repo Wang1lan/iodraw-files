@@ -3415,9 +3415,6 @@
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-47" value="舍入修正" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=15;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="90" y="650" width="100" height="28" as="geometry" />
         </mxCell>
-        <mxCell id="p0hSgLv_pljDAUqc8Wnj-101" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="p0hSgLv_pljDAUqc8Wnj-48" target="p0hSgLv_pljDAUqc8Wnj-87">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-48" value="R" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u12" parent="1">
           <mxGeometry x="420" y="750" width="120" height="60" as="geometry" />
         </mxCell>
