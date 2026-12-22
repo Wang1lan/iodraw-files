@@ -2590,43 +2590,43 @@
           <mxGeometry x="80" y="401" width="690" height="30" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-40" value="分段寻址与查表" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=15;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="80" y="533" width="230" height="32" as="geometry" />
+          <mxGeometry x="80" y="735" width="230" height="32" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-41" value="a &amp;lt; 64 时 k = 0。其余区间每翻倍分为 32 段，k 每次加 1。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="350" y="534" width="370" height="30" as="geometry" />
+          <mxGeometry x="350" y="736" width="370" height="30" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-42" value="I" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="s20" parent="1">
-          <mxGeometry x="80" y="600" width="110" height="60" as="geometry" />
+          <mxGeometry x="80" y="802" width="110" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-43" value="abs" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" comenType="u19" parent="1">
-          <mxGeometry x="273" y="600" width="70" height="60" as="geometry" />
+          <mxGeometry x="273" y="802" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-44" value="a" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u19" parent="1">
-          <mxGeometry x="420" y="604" width="100" height="52" as="geometry" />
+          <mxGeometry x="420" y="806" width="100" height="52" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-45" value="&amp;gt;&amp;gt; k" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" comenType="u6" parent="1">
-          <mxGeometry x="674" y="600" width="80" height="60" as="geometry" />
+          <mxGeometry x="674" y="802" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-46" value="b" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u6" parent="1">
-          <mxGeometry x="845" y="604" width="100" height="52" as="geometry" />
+          <mxGeometry x="845" y="806" width="100" height="52" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-47" value="+&#39;" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" comenType="u9" parent="1">
-          <mxGeometry x="1088" y="600" width="60" height="60" as="geometry" />
+          <mxGeometry x="1088" y="802" width="60" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-48" value="addr&lt;br&gt;0～479" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u9" parent="1">
-          <mxGeometry x="1222" y="600" width="116" height="60" as="geometry" />
+          <mxGeometry x="1222" y="802" width="116" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-49" value="ROM[addr]&lt;br&gt;480 × 27 位" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u27" parent="1">
-          <mxGeometry x="1417" y="600" width="154" height="60" as="geometry" />
+          <mxGeometry x="1417" y="802" width="154" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-50" value="word" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u27" parent="1">
-          <mxGeometry x="1417" y="732" width="154" height="60" as="geometry" />
+          <mxGeometry x="1417" y="934" width="154" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-51" value="k = Σ [a ≥ 2ⁱ]&lt;br&gt;i = 6～18" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u4" parent="1">
-          <mxGeometry x="628" y="732" width="172" height="60" as="geometry" />
+          <mxGeometry x="628" y="934" width="172" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-52" value="&amp;lt;&amp;lt; 5" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" comenType="u9" parent="1">
-          <mxGeometry x="1076" y="732" width="84" height="60" as="geometry" />
+          <mxGeometry x="1076" y="934" width="84" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-53" value="" style="rounded=0;html=1;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;edgeStyle=orthogonalEdgeStyle;jettySize=auto;endArrow=classic;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="XoMwE8LQLINs7mXnL40x-42" target="XoMwE8LQLINs7mXnL40x-43">
           <mxGeometry relative="1" as="geometry" />
@@ -2695,7 +2695,7 @@
         <mxCell id="XoMwE8LQLINs7mXnL40x-69" value="" style="rounded=0;html=1;endFill=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;noEdgeStyle=1;jettySize=auto;endArrow=classic;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="XoMwE8LQLINs7mXnL40x-44" target="XoMwE8LQLINs7mXnL40x-51">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="470" y="762" />
+              <mxPoint x="470" y="964" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -2729,55 +2729,55 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-77" value="段内线性插值" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=15;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="80" y="835" width="230" height="32" as="geometry" />
+          <mxGeometry x="80" y="1037" width="230" height="32" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-78" value="word 高 17 位为左端值 y0，低 10 位为增量 dy。k = 0 时，offset 与舍入偏置均为 0。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="350" y="836" width="530" height="30" as="geometry" />
+          <mxGeometry x="350" y="1038" width="530" height="30" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-79" value="a" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u19" parent="1">
-          <mxGeometry x="80" y="920" width="110" height="52" as="geometry" />
+          <mxGeometry x="80" y="1122" width="110" height="52" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-80" value="b" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u6" parent="1">
-          <mxGeometry x="80" y="1059" width="110" height="52" as="geometry" />
+          <mxGeometry x="80" y="1261" width="110" height="52" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-81" value="&amp;lt;&amp;lt; k" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" comenType="u19" parent="1">
-          <mxGeometry x="251" y="1055" width="82" height="60" as="geometry" />
+          <mxGeometry x="251" y="1257" width="82" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-82" value="k" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u4" parent="1">
-          <mxGeometry x="254" y="1151" width="76" height="52" as="geometry" />
+          <mxGeometry x="254" y="1353" width="76" height="52" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-83" value="−&#39;" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" comenType="u13" parent="1">
-          <mxGeometry x="420" y="916" width="60" height="60" as="geometry" />
+          <mxGeometry x="420" y="1118" width="60" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-84" value="offset" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u13" parent="1">
-          <mxGeometry x="548" y="920" width="110" height="52" as="geometry" />
+          <mxGeometry x="548" y="1122" width="110" height="52" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-85" value="×" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" comenType="u23" parent="1">
-          <mxGeometry x="750" y="916" width="60" height="60" as="geometry" />
+          <mxGeometry x="750" y="1118" width="60" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-86" value="dy&lt;br&gt;word[9:0]" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u10" parent="1">
-          <mxGeometry x="716" y="1055" width="128" height="60" as="geometry" />
+          <mxGeometry x="716" y="1257" width="128" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-87" value="+&#39;" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" comenType="u23" parent="1">
-          <mxGeometry x="930" y="916" width="60" height="60" as="geometry" />
+          <mxGeometry x="930" y="1118" width="60" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-88" value="偏置&lt;br&gt;(1 &amp;lt;&amp;lt; k) &amp;gt;&amp;gt; 1" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u13" parent="1">
-          <mxGeometry x="889" y="1055" width="142" height="60" as="geometry" />
+          <mxGeometry x="889" y="1257" width="142" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-89" value="&amp;gt;&amp;gt; k" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" comenType="u10" parent="1">
-          <mxGeometry x="1100" y="916" width="80" height="60" as="geometry" />
+          <mxGeometry x="1100" y="1118" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-90" value="k" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u4" parent="1">
-          <mxGeometry x="1101" y="1059" width="78" height="52" as="geometry" />
+          <mxGeometry x="1101" y="1261" width="78" height="52" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-91" value="+&#39;" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" comenType="u17" parent="1">
-          <mxGeometry x="1290" y="916" width="60" height="60" as="geometry" />
+          <mxGeometry x="1290" y="1118" width="60" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-92" value="y0&lt;br&gt;word[26:10]" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u17" parent="1">
-          <mxGeometry x="1247" y="1055" width="146" height="60" as="geometry" />
+          <mxGeometry x="1247" y="1257" width="146" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-93" value="插值幅值&lt;br&gt;F7" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="u17" parent="1">
-          <mxGeometry x="1431" y="916" width="142" height="60" as="geometry" />
+          <mxGeometry x="1431" y="1118" width="142" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-94" value="" style="rounded=0;html=1;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#D22B36;edgeStyle=orthogonalEdgeStyle;jettySize=auto;endArrow=classic;exitPerimeter=0;entryPerimeter=0;" edge="1" comenOperand="a" parent="1" source="XoMwE8LQLINs7mXnL40x-79" target="XoMwE8LQLINs7mXnL40x-83">
           <mxGeometry relative="1" as="geometry" />
@@ -2806,7 +2806,7 @@
         <mxCell id="XoMwE8LQLINs7mXnL40x-100" value="" style="rounded=0;html=1;endFill=1;exitX=1;exitY=0.5;entryX=0.5;entryY=1;strokeColor=#2767B0;noEdgeStyle=1;jettySize=auto;endArrow=classic;exitPerimeter=0;entryPerimeter=0;" edge="1" comenOperand="b" parent="1" source="XoMwE8LQLINs7mXnL40x-81" target="XoMwE8LQLINs7mXnL40x-83">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="450" y="1085" />
+              <mxPoint x="450" y="1287" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -2904,7 +2904,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-124" value="离线用 481 个节点生成 480 段。节点横坐标 x = a × 2ⁿ / S，Mid 取 S = 2066281，Fine 取 S = 231896。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="525" y="1162" width="655" height="30" as="geometry" />
+          <mxGeometry x="525" y="1364" width="655" height="30" as="geometry" />
         </mxCell>
         <mxCell id="wac5DOYA_ZNo-As9dpfn-2" value="&lt;font color=&quot;#ff0000&quot; style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;&lt;i&gt;LUT表的建立和查表说明&lt;/i&gt;&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="1680" y="102" width="220" height="40" as="geometry" />
