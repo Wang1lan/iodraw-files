@@ -3096,7 +3096,7 @@
           <mxGeometry x="470" y="240" width="760" height="30" as="geometry" />
         </mxCell>
         <mxCell id="kl6OXHWIUcIrkiVGEsPk-12" value="&lt;font color=&quot;#ff0000&quot; style=&quot;font-size: 14px;&quot;&gt;该红色框内的步骤对应右侧示例中的第5、6步以及第7步（但不包含乘以-1这一步）&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="kl6OXHWIUcIrkiVGEsPk-7">
-          <mxGeometry x="545" y="310" width="540" height="30" as="geometry" />
+          <mxGeometry x="550" y="310" width="540" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
