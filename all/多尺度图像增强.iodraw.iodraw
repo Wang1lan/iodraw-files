@@ -3436,7 +3436,7 @@
           <mxGeometry x="570" y="750" width="60" height="60" as="geometry" />
         </mxCell>
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-52" value="+&#39;" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" comenType="u15" parent="1">
-          <mxGeometry x="796" y="750" width="60" height="60" as="geometry" />
+          <mxGeometry x="778" y="750" width="60" height="60" as="geometry" />
         </mxCell>
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-93" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="p0hSgLv_pljDAUqc8Wnj-53" target="p0hSgLv_pljDAUqc8Wnj-92">
           <mxGeometry relative="1" as="geometry" />
@@ -3447,7 +3447,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-53" value="4+" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" comenType="u15" parent="1">
-          <mxGeometry x="900" y="750" width="72" height="60" as="geometry" />
+          <mxGeometry x="889" y="750" width="72" height="60" as="geometry" />
         </mxCell>
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-54" value="&amp;gt;&amp;gt; 3" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" comenType="u12" parent="1">
           <mxGeometry x="1132" y="750" width="76" height="60" as="geometry" />
@@ -3571,7 +3571,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-87" value="r7" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="710" y="750" width="40" height="60" as="geometry" />
+          <mxGeometry x="687" y="750" width="40" height="60" as="geometry" />
         </mxCell>
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-94" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="p0hSgLv_pljDAUqc8Wnj-92" target="p0hSgLv_pljDAUqc8Wnj-54">
           <mxGeometry relative="1" as="geometry" />
@@ -3582,7 +3582,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-92" value="corrNum" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1020" y="750" width="60" height="60" as="geometry" />
+          <mxGeometry x="1015" y="750" width="60" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
