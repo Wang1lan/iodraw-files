@@ -3564,7 +3564,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="p0hSgLv_pljDAUqc8Wnj-87" value="r7" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="p0hSgLv_pljDAUqc8Wnj-87" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;r7&lt;/font&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="687" y="750" width="40" height="60" as="geometry" />
         </mxCell>
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-94" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="p0hSgLv_pljDAUqc8Wnj-92" target="p0hSgLv_pljDAUqc8Wnj-54">
