@@ -2920,7 +2920,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="wac5DOYA_ZNo-As9dpfn-6" value="x" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="wac5DOYA_ZNo-As9dpfn-6" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;x&lt;/font&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="80" y="490" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wac5DOYA_ZNo-As9dpfn-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="wac5DOYA_ZNo-As9dpfn-9" target="wac5DOYA_ZNo-As9dpfn-12">
