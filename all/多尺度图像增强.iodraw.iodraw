@@ -2593,7 +2593,7 @@
           <mxGeometry x="80" y="456" width="230" height="32" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-41" value="a &amp;lt; 64 时 k = 0。其余区间每翻倍分为 32 段，k 每次加 1。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="350" y="457" width="900" height="30" as="geometry" />
+          <mxGeometry x="350" y="457" width="370" height="30" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-42" value="I" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="s20" parent="1">
           <mxGeometry x="80" y="523" width="110" height="60" as="geometry" />
