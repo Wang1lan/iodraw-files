@@ -3236,7 +3236,7 @@
           <mxGeometry x="80" y="62" width="246" height="40" as="geometry" />
         </mxCell>
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-2" value="使用原图中同一像素的 R、G、B，保留亮度分子 Y625。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="350" y="67" width="1050" height="30" as="geometry" />
+          <mxGeometry x="350" y="67" width="360" height="30" as="geometry" />
         </mxCell>
         <mxCell id="p0hSgLv_pljDAUqc8Wnj-3" value="RGB_X12" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#ff0000;" vertex="1" comenType="u12" comenPort="in" comenNet="RGB_X12" parent="1">
           <mxGeometry x="80" y="314" width="120" height="60" as="geometry" />
