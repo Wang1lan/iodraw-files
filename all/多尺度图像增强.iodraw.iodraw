@@ -3093,7 +3093,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-124" value="离线用 481 个节点生成 480 段。节点横坐标 x = a × 2ⁿ / S，Mid 取n = 14， S = 2066281；Fine 取 n = 11；S = 231896。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="kl6OXHWIUcIrkiVGEsPk-7">
-          <mxGeometry x="460" y="240" width="760" height="30" as="geometry" />
+          <mxGeometry x="470" y="240" width="760" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
