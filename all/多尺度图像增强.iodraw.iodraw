@@ -4016,10 +4016,10 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="PpBv412RO0klmjuKidHG-1" value="自适应权重模块" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=18;fontStyle=3;fontColor=#ff0000;" vertex="1" parent="1">
-          <mxGeometry x="80" y="62" width="246" height="40" as="geometry" />
+          <mxGeometry x="80" y="62" width="160" height="40" as="geometry" />
         </mxCell>
         <mxCell id="PpBv412RO0klmjuKidHG-2" value="先逐点映射得到 U0，再对 U0 做 7×7 滑窗求和。K 已包含 1/49。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="350" y="67" width="1200" height="30" as="geometry" />
+          <mxGeometry x="350" y="67" width="410" height="30" as="geometry" />
         </mxCell>
         <mxCell id="PpBv412RO0klmjuKidHG-3" value="Jc" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#ff0000;" vertex="1" comenType="u20" comenPort="in" comenNet="Jc" parent="1">
           <mxGeometry x="80" y="273" width="120" height="60" as="geometry" />
