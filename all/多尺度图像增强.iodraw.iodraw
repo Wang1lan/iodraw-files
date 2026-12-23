@@ -4262,7 +4262,7 @@
           <mxGeometry x="92" y="652" width="138" height="30" as="geometry" />
         </mxCell>
         <mxCell id="PpBv412RO0klmjuKidHG-66" value="7×7 滑窗求和" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=15;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="80" y="751" width="230" height="32" as="geometry" />
+          <mxGeometry x="80" y="751" width="110" height="32" as="geometry" />
         </mxCell>
         <mxCell id="PpBv412RO0klmjuKidHG-67" value="水平方向复制 U0 左右各 3 列，垂直方向复制 S7 上下各 3 行。两个窗口步长均为 1。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
           <mxGeometry x="350" y="752" width="530" height="30" as="geometry" />
