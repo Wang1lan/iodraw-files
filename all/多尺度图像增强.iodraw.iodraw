@@ -4381,7 +4381,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="PpBv412RO0klmjuKidHG-99" value="Wq 的整数范围为 4915～32768，R、G、B 三通道共用。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="80" y="1036" width="1030" height="30" as="geometry" />
+          <mxGeometry x="80" y="1036" width="360" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
