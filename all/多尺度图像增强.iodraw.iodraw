@@ -3554,7 +3554,7 @@
           <mxGeometry x="80" y="62" width="246" height="40" as="geometry" />
         </mxCell>
         <mxCell id="E5f6ldCwUe0bwiyN5EiX-2" value="3×3 滑窗，四周复制补边，步长 1。Y22 为中心像素，各点扩展为有符号数后相减。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="350" y="67" width="520" height="30" as="geometry" />
+          <mxGeometry x="319" y="90" width="520" height="30" as="geometry" />
         </mxCell>
         <mxCell id="E5f6ldCwUe0bwiyN5EiX-3" value="Y625" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#ff0000;" vertex="1" comenType="u22" comenPort="in" comenNet="Y625" parent="1">
           <mxGeometry x="128" y="163" width="120" height="60" as="geometry" />
