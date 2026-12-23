@@ -3971,18 +3971,6 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="E5f6ldCwUe0bwiyN5EiX-103" value="" style="rounded=0;html=1;endFill=1;exitX=1;exitY=0.5;entryX=0.5;entryY=1;noEdgeStyle=1;jettySize=auto;endArrow=classic;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="E5f6ldCwUe0bwiyN5EiX-84" target="E5f6ldCwUe0bwiyN5EiX-97">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1080" y="950" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="E5f6ldCwUe0bwiyN5EiX-104" value="u23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="E5f6ldCwUe0bwiyN5EiX-103">
-          <mxGeometry x="-0.38326" relative="1" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="E5f6ldCwUe0bwiyN5EiX-107" value="" style="rounded=0;html=1;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;edgeStyle=orthogonalEdgeStyle;jettySize=auto;endArrow=classic;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="E5f6ldCwUe0bwiyN5EiX-99" target="E5f6ldCwUe0bwiyN5EiX-98">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
