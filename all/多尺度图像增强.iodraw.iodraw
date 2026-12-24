@@ -4929,11 +4929,6 @@
         <mxCell id="KBgpc65s2hNo05_37HZq-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="KBgpc65s2hNo05_37HZq-21" target="KBgpc65s2hNo05_37HZq-24">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="KBgpc65s2hNo05_37HZq-20" value="u19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="KBgpc65s2hNo05_37HZq-19">
-          <mxGeometry x="-0.0278" y="3" relative="1" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="KBgpc65s2hNo05_37HZq-21" value="&amp;gt;&amp;gt; 3" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" comenType="u9" parent="1">
           <mxGeometry x="1004" y="740" width="84" height="60" as="geometry" />
         </mxCell>
