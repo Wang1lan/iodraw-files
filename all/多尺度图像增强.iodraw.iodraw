@@ -4644,7 +4644,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="gRwzda1NI56l-lLxu2Jz-44" value="舍入右移 3 位" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="s18" parent="1">
+        <mxCell id="gRwzda1NI56l-lLxu2Jz-44" value="&lt;b&gt;舍入右移 3 位&lt;/b&gt;" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="s18" parent="1">
           <mxGeometry x="667" y="561" width="136" height="60" as="geometry" />
         </mxCell>
         <mxCell id="gRwzda1NI56l-lLxu2Jz-45" value="FT&lt;br&gt;F5" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="s18" parent="1">
