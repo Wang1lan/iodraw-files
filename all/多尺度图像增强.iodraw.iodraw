@@ -4478,7 +4478,7 @@
           <mxGeometry x="80" y="1036" width="360" height="30" as="geometry" />
         </mxCell>
         <mxCell id="YtxlsFSaSU61UpSF3FLX-1" value="" style="group" vertex="1" connectable="0" parent="1">
-          <mxGeometry x="720" y="700" width="320" height="200" as="geometry" />
+          <mxGeometry x="60" y="820" width="320" height="200" as="geometry" />
         </mxCell>
         <mxCell id="YtxlsFSaSU61UpSF3FLX-2" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" edge="1" parent="YtxlsFSaSU61UpSF3FLX-1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
