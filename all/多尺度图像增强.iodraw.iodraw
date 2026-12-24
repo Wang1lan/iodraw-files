@@ -636,7 +636,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="YwWp1QxTBsrN9SETbkmk" name="细节层提取模块">
-    <mxGraphModel dx="1352" dy="578" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="0" shadow="0">
+    <mxGraphModel dx="1453" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2626,7 +2626,7 @@
         <mxCell id="XoMwE8LQLINs7mXnL40x-21" value="AccFine&lt;br&gt;F18" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#ff0000;" parent="1" vertex="1" comenType="s31" comenPort="in" comenNet="AccFine">
           <mxGeometry x="79" y="244" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="XoMwE8LQLINs7mXnL40x-22" value="&lt;b&gt;舍入右移 11 位&lt;/b&gt;" style="whiteSpace=wrap;html=1;fontSize=14;" parent="1" vertex="1" comenType="s20">
+        <mxCell id="XoMwE8LQLINs7mXnL40x-22" value="&lt;b&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;i&gt;舍入右移 11 位&lt;/i&gt;&lt;/font&gt;&lt;/b&gt;" style="whiteSpace=wrap;html=1;fontSize=14;" parent="1" vertex="1" comenType="s20">
           <mxGeometry x="308" y="244" width="154" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-23" value="I = FineIndex&lt;br&gt;|I| ≤ 463679" style="whiteSpace=wrap;html=1;fontSize=14;" parent="1" vertex="1" comenType="s20">
