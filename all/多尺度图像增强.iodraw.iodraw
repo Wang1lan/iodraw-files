@@ -4984,7 +4984,7 @@
           <mxGeometry x="945" y="950" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="sY-yKWYaQSBqF1LEJ3SZ-1" value="" style="group" vertex="1" connectable="0" parent="1">
-          <mxGeometry x="710" y="790" width="320" height="200" as="geometry" />
+          <mxGeometry x="70" y="810" width="320" height="200" as="geometry" />
         </mxCell>
         <mxCell id="sY-yKWYaQSBqF1LEJ3SZ-2" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" edge="1" parent="sY-yKWYaQSBqF1LEJ3SZ-1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
