@@ -412,8 +412,8 @@
         <mxCell id="NGU4a-VzoGOC8RPBbMah-67" value="FPGA 寄存器顺序　MidGain2、FineGain2、L、H、K、shiftCode" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=15;" parent="1" vertex="1">
           <mxGeometry x="80" y="640" width="510" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="uZoRo4IwaXxFKrb5nCMi-1" value="GLow = round(10237500)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="780" y="188" width="160" height="30" as="geometry" />
+        <mxCell id="uZoRo4IwaXxFKrb5nCMi-1" value="GLow = round(10237500 * float_GL)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="810" y="170" width="220" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
