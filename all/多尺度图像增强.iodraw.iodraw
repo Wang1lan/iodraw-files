@@ -1,6 +1,6 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0" version="24.7.17" pages="8">
   <diagram name="参数说明" id="H26ebGU9Lvvv7eNP5nQ9">
-    <mxGraphModel dx="1486" dy="652" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1246" dy="652" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -413,7 +413,7 @@
           <mxGeometry x="80" y="640" width="510" height="30" as="geometry" />
         </mxCell>
         <mxCell id="uZoRo4IwaXxFKrb5nCMi-1" value="GLow = round(10237500 * float_GL)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="840" y="220" width="220" height="30" as="geometry" />
+          <mxGeometry x="840" y="225" width="220" height="30" as="geometry" />
         </mxCell>
         <mxCell id="uZoRo4IwaXxFKrb5nCMi-2" value="GHigh = round(10237500 * float_GH)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="840" y="266" width="220" height="30" as="geometry" />
