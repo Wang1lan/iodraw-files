@@ -376,7 +376,7 @@
         <mxCell id="Xek5iIEFAqK9NHbM3bHp-8" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=15;" vertex="1" parent="NGU4a-VzoGOC8RPBbMah-2">
           <mxGeometry y="477" width="760" height="43" as="geometry" />
         </mxCell>
-        <mxCell id="Xek5iIEFAqK9NHbM3bHp-9" value="shiftCode = A - 17" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;rowspan=1;colspan=6;" vertex="1" parent="Xek5iIEFAqK9NHbM3bHp-8">
+        <mxCell id="Xek5iIEFAqK9NHbM3bHp-9" value="shiftCode = A - 17，0~5之间" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;rowspan=1;colspan=6;" vertex="1" parent="Xek5iIEFAqK9NHbM3bHp-8">
           <mxGeometry width="760" height="43" as="geometry">
             <mxRectangle width="127" height="43" as="alternateBounds" />
           </mxGeometry>
