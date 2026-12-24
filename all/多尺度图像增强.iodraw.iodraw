@@ -4116,7 +4116,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="IRAcgGTj3JM-HLomPBd9" name="自适应权重模块">
-    <mxGraphModel dx="1638" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1654" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -4359,7 +4359,7 @@
           <mxGeometry x="80" y="781" width="110" height="32" as="geometry" />
         </mxCell>
         <mxCell id="PpBv412RO0klmjuKidHG-67" value="水平方向复制 U0 左右各 3 列，垂直方向复制 S7 上下各 3 行。两个窗口步长均为 1。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" parent="1" vertex="1">
-          <mxGeometry x="350" y="782" width="530" height="30" as="geometry" />
+          <mxGeometry x="320" y="824" width="530" height="30" as="geometry" />
         </mxCell>
         <mxCell id="PpBv412RO0klmjuKidHG-68" value="U0" style="whiteSpace=wrap;html=1;fontSize=14;" parent="1" vertex="1" comenType="u15">
           <mxGeometry x="80" y="903" width="100" height="60" as="geometry" />
@@ -4476,6 +4476,33 @@
         </mxCell>
         <mxCell id="PpBv412RO0klmjuKidHG-99" value="Wq 的整数范围为 4915～32768，R、G、B 三通道共用。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" parent="1" vertex="1">
           <mxGeometry x="80" y="1036" width="360" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="YtxlsFSaSU61UpSF3FLX-1" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="720" y="700" width="320" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="YtxlsFSaSU61UpSF3FLX-2" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" edge="1" parent="YtxlsFSaSU61UpSF3FLX-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint as="sourcePoint" />
+            <mxPoint x="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtxlsFSaSU61UpSF3FLX-3" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" edge="1" parent="YtxlsFSaSU61UpSF3FLX-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint as="sourcePoint" />
+            <mxPoint y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtxlsFSaSU61UpSF3FLX-4" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" edge="1" parent="YtxlsFSaSU61UpSF3FLX-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="320" y="190" as="sourcePoint" />
+            <mxPoint x="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtxlsFSaSU61UpSF3FLX-5" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" edge="1" parent="YtxlsFSaSU61UpSF3FLX-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2" y="195" as="sourcePoint" />
+            <mxPoint x="320" y="195" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
