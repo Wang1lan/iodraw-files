@@ -4857,8 +4857,8 @@
         <mxCell id="gRwzda1NI56l-lLxu2Jz-102" value="Pre20 在有符号域内限幅，范围为 0～4293394560。加 2¹⁹ 后右移 20 位，输出每通道 0～4095。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
           <mxGeometry x="80" y="1331" width="600" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="VugO79RmMpy_0zOGsi5y-1" value="&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;舍入移位&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;有符号舍入先取绝对值，加 2ⁿ⁻¹ 后右移 n 位，再恢复符号。&lt;b&gt;&lt;font color=&quot;#ff0000&quot;&gt;Mid 和 Fine 的 n 分别为 14 和 11。&lt;/font&gt;&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="80" y="370" width="600" height="60" as="geometry" />
+        <mxCell id="VugO79RmMpy_0zOGsi5y-1" value="&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;舍入移位&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="80" y="690" width="250" height="50" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
