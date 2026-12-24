@@ -3651,7 +3651,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="k4OshXa3Zsi2-WwiUz3F" name="梯度幅值模块">
-    <mxGraphModel dx="1352" dy="578" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="0" shadow="0">
+    <mxGraphModel dx="1654" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -4475,7 +4475,7 @@
           <mxGeometry x="80" y="1036" width="360" height="30" as="geometry" />
         </mxCell>
         <mxCell id="YtxlsFSaSU61UpSF3FLX-1" value="" style="group" vertex="1" connectable="0" parent="1">
-          <mxGeometry x="60" y="750" width="1530" height="320" as="geometry" />
+          <mxGeometry x="60" y="750" width="1530" height="330" as="geometry" />
         </mxCell>
         <mxCell id="YtxlsFSaSU61UpSF3FLX-2" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" edge="1" parent="YtxlsFSaSU61UpSF3FLX-1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
@@ -4486,23 +4486,23 @@
         <mxCell id="YtxlsFSaSU61UpSF3FLX-3" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" edge="1" parent="YtxlsFSaSU61UpSF3FLX-1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint as="sourcePoint" />
-            <mxPoint y="320" as="targetPoint" />
+            <mxPoint y="330" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="YtxlsFSaSU61UpSF3FLX-4" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" edge="1" parent="YtxlsFSaSU61UpSF3FLX-1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="1530" y="304" as="sourcePoint" />
+            <mxPoint x="1530" y="313.5" as="sourcePoint" />
             <mxPoint x="1530" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="YtxlsFSaSU61UpSF3FLX-5" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" edge="1" parent="YtxlsFSaSU61UpSF3FLX-1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="9.5625" y="312" as="sourcePoint" />
-            <mxPoint x="1530" y="312" as="targetPoint" />
+            <mxPoint x="9.5625" y="321.75" as="sourcePoint" />
+            <mxPoint x="1530" y="321.75" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="PpBv412RO0klmjuKidHG-67" value="水平方向复制 U0 左右各 3 列，垂直方向复制 S7 上下各 3 行。两个窗口步长均为 1。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" parent="YtxlsFSaSU61UpSF3FLX-1" vertex="1">
-          <mxGeometry x="220" y="31" width="530" height="30" as="geometry" />
+          <mxGeometry x="220" y="34.03125" width="530" height="30.9375" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
