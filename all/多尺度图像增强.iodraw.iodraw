@@ -4116,7 +4116,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="IRAcgGTj3JM-HLomPBd9" name="自适应权重模块">
-    <mxGraphModel dx="1254" dy="541" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1352" dy="578" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -4364,7 +4364,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="PpBv412RO0klmjuKidHG-65" value="bias = 1 &amp;lt;&amp;lt; (A − 1)" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" parent="1" vertex="1">
-          <mxGeometry x="92" y="652" width="138" height="30" as="geometry" />
+          <mxGeometry x="1090" y="610" width="138" height="30" as="geometry" />
         </mxCell>
         <mxCell id="PpBv412RO0klmjuKidHG-66" value="7×7 滑窗求和" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=15;fontStyle=1;" parent="1" vertex="1">
           <mxGeometry x="80" y="751" width="110" height="32" as="geometry" />
