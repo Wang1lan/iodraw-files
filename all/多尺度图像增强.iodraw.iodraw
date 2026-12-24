@@ -2555,7 +2555,7 @@
         <mxCell id="XoMwE8LQLINs7mXnL40x-3" value="AccMid&lt;br&gt;F21" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#ff0000;" parent="1" vertex="1" comenType="s34" comenPort="in" comenNet="AccMid">
           <mxGeometry x="79" y="114" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="XoMwE8LQLINs7mXnL40x-4" value="舍入右移 14 位" style="whiteSpace=wrap;html=1;fontSize=14;" parent="1" vertex="1" comenType="s20">
+        <mxCell id="XoMwE8LQLINs7mXnL40x-4" value="&lt;b&gt;舍入右移 14 位&lt;/b&gt;" style="whiteSpace=wrap;html=1;fontSize=14;" parent="1" vertex="1" comenType="s20">
           <mxGeometry x="308" y="114" width="154" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-5" value="I = MidIndex&lt;br&gt;|I| ≤ 516444" style="whiteSpace=wrap;html=1;fontSize=14;" parent="1" vertex="1" comenType="s20">
@@ -4974,7 +4974,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="KBgpc65s2hNo05_37HZq-31" value="AccMid_x&amp;lt;0" style="rhombus;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1">
+        <mxCell id="KBgpc65s2hNo05_37HZq-31" value="PF&amp;lt;0" style="rhombus;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="1155" y="850" width="130" height="80" as="geometry" />
         </mxCell>
         <mxCell id="KBgpc65s2hNo05_37HZq-32" value="y = -v" style="whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1">
