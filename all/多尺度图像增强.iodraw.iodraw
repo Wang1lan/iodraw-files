@@ -2555,7 +2555,7 @@
         <mxCell id="XoMwE8LQLINs7mXnL40x-3" value="AccMid&lt;br&gt;F21" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#ff0000;" parent="1" vertex="1" comenType="s34" comenPort="in" comenNet="AccMid">
           <mxGeometry x="79" y="114" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="XoMwE8LQLINs7mXnL40x-4" value="&lt;b&gt;舍入右移 14 位&lt;/b&gt;" style="whiteSpace=wrap;html=1;fontSize=14;" parent="1" vertex="1" comenType="s20">
+        <mxCell id="XoMwE8LQLINs7mXnL40x-4" value="&lt;b&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;i&gt;舍入右移 14 位&lt;/i&gt;&lt;/font&gt;&lt;/b&gt;" style="whiteSpace=wrap;html=1;fontSize=14;" parent="1" vertex="1" comenType="s20">
           <mxGeometry x="308" y="114" width="154" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-5" value="I = MidIndex&lt;br&gt;|I| ≤ 516444" style="whiteSpace=wrap;html=1;fontSize=14;" parent="1" vertex="1" comenType="s20">
