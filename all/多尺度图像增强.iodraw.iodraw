@@ -2542,7 +2542,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="y6q9LC0jdhi785wKVoxe" name="非线性映射模块">
-    <mxGraphModel dx="1693" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="0" shadow="0">
+    <mxGraphModel dx="1453" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -3171,12 +3171,12 @@
           <mxGeometry x="47.16923076923077" y="150" width="330" height="30" as="geometry" />
         </mxCell>
         <mxCell id="kl6OXHWIUcIrkiVGEsPk-7" value="" style="group" parent="1" vertex="1" connectable="0">
-          <mxGeometry x="27" y="1262" width="1360" height="380" as="geometry" />
+          <mxGeometry x="27" y="1262" width="1543" height="380" as="geometry" />
         </mxCell>
         <mxCell id="kl6OXHWIUcIrkiVGEsPk-8" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" parent="kl6OXHWIUcIrkiVGEsPk-7" edge="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint as="sourcePoint" />
-            <mxPoint x="1359.9999999999998" as="targetPoint" />
+            <mxPoint x="1542.9999999999998" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="kl6OXHWIUcIrkiVGEsPk-9" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" parent="kl6OXHWIUcIrkiVGEsPk-7" edge="1">
@@ -3187,21 +3187,21 @@
         </mxCell>
         <mxCell id="kl6OXHWIUcIrkiVGEsPk-10" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" parent="kl6OXHWIUcIrkiVGEsPk-7" edge="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="1359.9999999999998" y="361" as="sourcePoint" />
-            <mxPoint x="1359.9999999999998" as="targetPoint" />
+            <mxPoint x="1542.9999999999998" y="361" as="sourcePoint" />
+            <mxPoint x="1542.9999999999998" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="kl6OXHWIUcIrkiVGEsPk-11" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" parent="kl6OXHWIUcIrkiVGEsPk-7" edge="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="8.5" y="370.5" as="sourcePoint" />
-            <mxPoint x="1359.9999999999998" y="370.5" as="targetPoint" />
+            <mxPoint x="9.643749999999999" y="370.5" as="sourcePoint" />
+            <mxPoint x="1542.9999999999998" y="370.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="XoMwE8LQLINs7mXnL40x-124" value="离线用 481 个节点生成 480 段。节点横坐标 x = a × 2ⁿ / S，Mid 取n = 14， S = 2066281；Fine 取 n = 11；S = 231896。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" parent="kl6OXHWIUcIrkiVGEsPk-7" vertex="1">
-          <mxGeometry x="470" y="240" width="760" height="30" as="geometry" />
+          <mxGeometry x="533.2426470588235" y="240" width="862.2647058823529" height="30" as="geometry" />
         </mxCell>
         <mxCell id="kl6OXHWIUcIrkiVGEsPk-12" value="&lt;font color=&quot;#ff0000&quot; style=&quot;font-size: 14px;&quot;&gt;该红色框内的步骤对应右侧示例中的第5、6步以及第7步（但不包含乘以-1这一步）&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="kl6OXHWIUcIrkiVGEsPk-7" vertex="1">
-          <mxGeometry x="550" y="310" width="540" height="30" as="geometry" />
+          <mxGeometry x="624.0073529411765" y="310" width="540" height="30" as="geometry" />
         </mxCell>
         <mxCell id="J0XNE_Zm9ewGNSCUeL7x-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="J0XNE_Zm9ewGNSCUeL7x-3" target="J0XNE_Zm9ewGNSCUeL7x-6" edge="1">
           <mxGeometry relative="1" as="geometry" />
