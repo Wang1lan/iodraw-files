@@ -4489,7 +4489,7 @@
           <mxGeometry x="80" y="62" width="246" height="40" as="geometry" />
         </mxCell>
         <mxCell id="gRwzda1NI56l-lLxu2Jz-2" value="R、G、B 分别融合。原图与 Mid 支路相加，只有 Fine 支路乘以共享权重 Wq。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="350" y="67" width="1170" height="30" as="geometry" />
+          <mxGeometry x="350" y="67" width="500" height="30" as="geometry" />
         </mxCell>
         <mxCell id="gRwzda1NI56l-lLxu2Jz-3" value="RGB_X12" style="whiteSpace=wrap;html=1;fontSize=14;fontColor=#ff0000;" vertex="1" comenType="u12" comenPort="in" comenNet="RGB_X12" parent="1">
           <mxGeometry x="80" y="156" width="120" height="60" as="geometry" />
@@ -4730,16 +4730,16 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="gRwzda1NI56l-lLxu2Jz-67" value="Base8 符号扩展后乘 4096，对齐到 F20。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="807" y="286" width="468" height="30" as="geometry" />
+          <mxGeometry x="807" y="286" width="273" height="30" as="geometry" />
         </mxCell>
         <mxCell id="gRwzda1NI56l-lLxu2Jz-68" value="MidGain2 = 2 × MidGain，FineGain2 = 2 × FineGain。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="807" y="338" width="495" height="30" as="geometry" />
+          <mxGeometry x="807" y="338" width="343" height="30" as="geometry" />
         </mxCell>
         <mxCell id="gRwzda1NI56l-lLxu2Jz-69" value="FT = sign(PF) × ((abs(PF) + 4) &amp;gt;&amp;gt; 3)" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="654" y="717" width="590" height="30" as="geometry" />
+          <mxGeometry x="654" y="717" width="236" height="30" as="geometry" />
         </mxCell>
         <mxCell id="gRwzda1NI56l-lLxu2Jz-70" value="合并后限幅与舍入" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=15;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="80" y="759" width="240" height="32" as="geometry" />
+          <mxGeometry x="80" y="759" width="140" height="32" as="geometry" />
         </mxCell>
         <mxCell id="gRwzda1NI56l-lLxu2Jz-71" value="Pre20&lt;br&gt;F20" style="whiteSpace=wrap;html=1;fontSize=14;" vertex="1" comenType="s35" parent="1">
           <mxGeometry x="80" y="949" width="120" height="60" as="geometry" />
