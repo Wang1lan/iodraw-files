@@ -343,7 +343,7 @@
         <mxCell id="Xek5iIEFAqK9NHbM3bHp-1" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=15;" vertex="1" parent="NGU4a-VzoGOC8RPBbMah-2">
           <mxGeometry y="433" width="760" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="Xek5iIEFAqK9NHbM3bHp-2" value="slopeK = floor(17*2^(20+A) + 490*d) / (980*d)" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;rowspan=1;colspan=6;" vertex="1" parent="Xek5iIEFAqK9NHbM3bHp-1">
+        <mxCell id="Xek5iIEFAqK9NHbM3bHp-2" value="slopeK = floor(17 * 2^(20+A) + 490*d) / (980*d)" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=15;rowspan=1;colspan=6;" vertex="1" parent="Xek5iIEFAqK9NHbM3bHp-1">
           <mxGeometry width="760" height="44" as="geometry">
             <mxRectangle width="127" height="44" as="alternateBounds" />
           </mxGeometry>
