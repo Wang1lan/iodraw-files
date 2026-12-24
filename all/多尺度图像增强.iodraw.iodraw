@@ -4481,12 +4481,12 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ohQQaTp8Fdo3rL0J-KEH" name="融合模块">
-    <mxGraphModel dx="1878" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1352" dy="578" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="gRwzda1NI56l-lLxu2Jz-1" value="融合模块" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=18;fontStyle=3;fontColor=#ff0000;" vertex="1" parent="1">
-          <mxGeometry x="80" y="62" width="246" height="40" as="geometry" />
+          <mxGeometry x="80" y="62" width="90" height="40" as="geometry" />
         </mxCell>
         <mxCell id="gRwzda1NI56l-lLxu2Jz-2" value="R、G、B 分别融合。原图与 Mid 支路相加，只有 Fine 支路乘以共享权重 Wq。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
           <mxGeometry x="350" y="67" width="500" height="30" as="geometry" />
