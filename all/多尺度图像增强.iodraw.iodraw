@@ -4855,7 +4855,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="gRwzda1NI56l-lLxu2Jz-102" value="Pre20 在有符号域内限幅，范围为 0～4293394560。加 2¹⁹ 后右移 20 位，输出每通道 0～4095。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;spacing=0;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="80" y="1069" width="1440" height="30" as="geometry" />
+          <mxGeometry x="80" y="1069" width="600" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
