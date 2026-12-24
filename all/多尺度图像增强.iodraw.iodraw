@@ -415,7 +415,7 @@
         <mxCell id="uZoRo4IwaXxFKrb5nCMi-1" value="GLow = round(10237500 * float_GL)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="840" y="210" width="220" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="uZoRo4IwaXxFKrb5nCMi-2" value="GLow = round(10237500 * float_GL)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+        <mxCell id="uZoRo4IwaXxFKrb5nCMi-2" value="GHigh = round(10237500 * float_GL)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="840" y="250" width="220" height="30" as="geometry" />
         </mxCell>
       </root>
