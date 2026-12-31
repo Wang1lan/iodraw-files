@@ -101,7 +101,7 @@
           <mxGeometry x="1179" y="507.5" width="45" height="45" as="geometry" />
         </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-29" value="Global_MidGain" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="1220" y="680" width="120" height="60" as="geometry" />
+          <mxGeometry x="1059" y="410" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-31" value="Fine_enh_temp" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="1289" y="500" width="120" height="60" as="geometry" />
