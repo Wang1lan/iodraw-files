@@ -12,7 +12,7 @@
             <Array as="points">
               <mxPoint x="460" y="630" />
               <mxPoint x="560" y="630" />
-              <mxPoint x="560" y="418" />
+              <mxPoint x="560" y="370" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -172,8 +172,14 @@
         <mxCell id="XnxIiBgito3qmY0Qb-sE-55" value="EnhRGB" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="781.5" y="966" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="USXlAsBGZdnG0UA4l7Cz-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="USXlAsBGZdnG0UA4l7Cz-3" target="USXlAsBGZdnG0UA4l7Cz-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="USXlAsBGZdnG0UA4l7Cz-3" value="亮度自适应&lt;div&gt;增益权重LUT&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="707" y="340" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="USXlAsBGZdnG0UA4l7Cz-7" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="907" y="340" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
