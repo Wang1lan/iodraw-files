@@ -176,7 +176,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="USXlAsBGZdnG0UA4l7Cz-3" value="亮度自适应&lt;div&gt;增益权重LUT&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="600" y="340" width="120" height="60" as="geometry" />
+          <mxGeometry x="594" y="340" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="USXlAsBGZdnG0UA4l7Cz-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="USXlAsBGZdnG0UA4l7Cz-7" target="USXlAsBGZdnG0UA4l7Cz-9">
           <mxGeometry relative="1" as="geometry" />
