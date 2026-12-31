@@ -161,7 +161,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-53" value="RawRGB" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="160" y="387.5" width="120" height="60" as="geometry" />
+          <mxGeometry x="160" y="460" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-55" value="EnhRGB" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="781.5" y="966" width="120" height="60" as="geometry" />
