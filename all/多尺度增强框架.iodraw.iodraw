@@ -68,6 +68,9 @@
         <mxCell id="XnxIiBgito3qmY0Qb-sE-13" value="×" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="1224" y="205.5" width="45" height="45" as="geometry" />
         </mxCell>
+        <mxCell id="USXlAsBGZdnG0UA4l7Cz-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="XnxIiBgito3qmY0Qb-sE-15" target="USXlAsBGZdnG0UA4l7Cz-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-15" value="Global_MidGain" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="1019" y="310" width="120" height="30" as="geometry" />
         </mxCell>
@@ -98,13 +101,13 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-27" value="×" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="1179" y="507.5" width="45" height="45" as="geometry" />
+          <mxGeometry x="1224" y="507.5" width="45" height="45" as="geometry" />
         </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-29" value="Global_MidGain" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="1019" y="410" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-31" value="Fine_enh_temp" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="1289" y="500" width="120" height="60" as="geometry" />
+          <mxGeometry x="1334" y="500" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-38" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="XnxIiBgito3qmY0Qb-sE-34" target="XnxIiBgito3qmY0Qb-sE-37" edge="1">
           <mxGeometry relative="1" as="geometry" />
@@ -192,6 +195,9 @@
         </mxCell>
         <mxCell id="USXlAsBGZdnG0UA4l7Cz-9" value="×" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
           <mxGeometry x="917" y="347.5" width="45" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="USXlAsBGZdnG0UA4l7Cz-17" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1219" y="295" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
