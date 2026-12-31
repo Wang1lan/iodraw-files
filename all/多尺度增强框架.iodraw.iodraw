@@ -140,7 +140,7 @@
         </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-57" value="BT709" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="XnxIiBgito3qmY0Qb-sE-54" vertex="1" connectable="0">
           <mxGeometry x="-0.219" relative="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="-6" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="bTKGz0qKDhBuoBqksSaj-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="XnxIiBgito3qmY0Qb-sE-53" target="XnxIiBgito3qmY0Qb-sE-3" edge="1">
